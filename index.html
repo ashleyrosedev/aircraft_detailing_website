@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brightwork — Aircraft Appearance &amp; Preservation Services</title>
+    <meta
+      name="description"
+      content="Mobile aircraft detailing, appearance preservation, and documentation for owners, FBOs, charter operators, and flight schools."
+    />
+    <!-- Default Open Graph tags — per-page tags set by react-helmet-async
+         override these once JS loads. These cover any route where the
+         JS hasn't executed yet (e.g. some non-JS crawlers). -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Brightwork" />
+    <meta property="og:title" content="Brightwork — Aircraft Appearance &amp; Preservation Services" />
+    <meta property="og:description" content="Mobile aircraft detailing, appearance preservation, and documentation for owners, FBOs, charter operators, and flight schools." />
+    <meta property="og:url" content="https://brightworkdetailing.com/" />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1734750358398-917f1da67c1f?auto=format&fit=crop&w=1200&q=80" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+    <!-- Responsive preload matching BrandBackdrop's mobile (w=1200, shown
+         below Tailwind's md breakpoint) / desktop (w=2560) split — keep the
+         widths and breakpoint here in sync with src/lib/sample-backgrounds.ts
+         and src/components/layout/BrandBackdrop.tsx. Without imagesrcset,
+         every visitor (including mobile) would preload the full desktop
+         image regardless of which one their CSS actually requests. -->
+    <link
+      rel="preload"
+      as="image"
+      href="https://images.unsplash.com/photo-1734750358398-917f1da67c1f?auto=format&fit=crop&w=2560&q=90"
+      imagesrcset="https://images.unsplash.com/photo-1734750358398-917f1da67c1f?auto=format&fit=crop&q=90&w=1200 1200w, https://images.unsplash.com/photo-1734750358398-917f1da67c1f?auto=format&fit=crop&q=90&w=2560 2560w"
+      imagesizes="(max-width: 767px) 1200px, 2560px"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-paper text-ink font-body antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

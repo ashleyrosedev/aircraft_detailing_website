@@ -1,0 +1,16 @@
+User-agent: *
+
+# Public marketing pages — allow full crawl
+Allow: /
+Allow: /about
+Allow: /estimate
+
+# Auth pages and authenticated app areas — not content for search results
+Disallow: /login
+Disallow: /signup
+Disallow: /admin
+Disallow: /admin/
+Disallow: /portal
+Disallow: /portal/
+
+Sitemap: https://brightworkdetailing.com/sitemap.xml
